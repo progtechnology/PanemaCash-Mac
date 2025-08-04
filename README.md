@@ -1,0 +1,1 @@
+# PanemaCash-Mac
